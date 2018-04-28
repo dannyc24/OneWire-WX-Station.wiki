@@ -20,7 +20,8 @@ I purchased the [Diymore Digital Breakout BME280 Temperature Humidity Barometric
 ### VEML6070 
 This is a UV Light Sensor. At the moment still testing this, but wanting to see if I can use this to perform basic cloud detection. 
 
-UV Sensitivity Detection Light Sensor for Arduino I2c 
+UV Sensitivity Detection Light Sensor for Arduino I2C, the specific one I am using was purchased from [Ebay](https://www.ebay.com/itm/VEML6070-UV-Sensitivity-Detection-Light-Sensor-for-Arduino-I2C-GY-VEML6070/311745667511?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649)
+
 
 
 
